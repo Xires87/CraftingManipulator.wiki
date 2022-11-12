@@ -2,6 +2,8 @@
 
 Recipe Blocking Rules let you lock recipes for selected items and unlock them, when player meets specified conditions.
 
+-----------------------
+
 ## RecipeBlockingRules
 
 This is the simplest rule. It makes selected items uncraftable (forever).
