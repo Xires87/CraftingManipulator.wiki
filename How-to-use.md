@@ -13,3 +13,5 @@ Example:
                 [...]
 	}
 ```
+
+# [Practical examples](https://github.com/Xires87/FrycMod/blob/master/src/main/java/net/fryc/frycmod/FrycMod.java)
