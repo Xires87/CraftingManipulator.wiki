@@ -23,7 +23,7 @@ All planks cannot be crafted and have a tooltip "Uncraftable". When player holds
 -------------------------------------------------------------------------------------------------------
 
 
-## ItemInInventoryRBR
+### ItemInInventoryRBR
 
 Makes selected items craftable only when player has specified item(-s) in inventory.
 
@@ -44,7 +44,7 @@ All planks cannot be crafted when player doesn't have dirt in inventory. Additio
 
 ------------------------------------------------------
 
-## StandNearBlockRBR
+### StandNearBlockRBR
 
 Makes selected items craftable only when player stands near one of the specified blocks
 
@@ -63,7 +63,7 @@ All planks cannot be crafted when player doesn't stand near soul sand or soul so
 
 --------------------------------------------------------
 
-## BeOnBiomeRBR
+### BeOnBiomeRBR
 
 Makes selected items craftable only when player is on one of specified biomes
 
@@ -80,7 +80,7 @@ All planks cannot be crafted when player is not on one of the forest biomes. Add
 
 ------------------------------------------------------
 
-## PlayerLevelRBR
+### PlayerLevelRBR
 
 Makes selected items craftable only when player has specified level
 
