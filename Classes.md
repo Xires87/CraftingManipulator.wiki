@@ -87,14 +87,19 @@ All planks cannot be crafted when player is not on one of the forest biomes. Add
 
 Makes selected items craftable only when player has specified level
 
-It requires ```int``` and ```boolean```   
-int is the level. When boolean is false, player must have specified level (or higher level) to craft. When true, player must be <b>under</b> specified level to craft item
+It requires ```int``` <s>and ```boolean```</s>   
+int is the level. <s>When boolean is false, player must have specified level (or higher level) to craft. When true, player must be <b>under</b> specified level to craft item</s>
 
+<i>Boolean has been deleted in 1.0.2 version. Use rule reversing
 
+1.0.1 version:
 ```java
 PlayerLevelRBR EXAMPLE = new PlayerLevelRBR("12 lvl", ItemTags.PLANKS, 12, false);
 ```
-
+1.0.2 version:
+```java
+PlayerLevelRBR EXAMPLE = new PlayerLevelRBR("12 lvl", ItemTags.PLANKS, 12);
+```
 <b>Result:</b>
 
 All planks cannot be crafted when player doesn't have 12 lvl or higher. Additionally, appends tooltip "Crafting Requirements (SHIFT)" to locked items and when player holds shift, that tooltip is replaced with our string saying "12 lvl"
@@ -174,3 +179,9 @@ PlaySoundOCR EXAMPLE = new PlaySoundOCR(ItemTags.PLANKS, SoundEvents.BLOCK_WOOD_
 Player will hear a sound of wood breaking when crafts planks.
 
 ----------------------------------------------------------------------------
+
+# Rule reversing
+```java
+YOUR_RULE.setReversed(true);
+```
+//todo
