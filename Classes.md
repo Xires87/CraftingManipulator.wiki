@@ -180,6 +180,18 @@ Player will hear a sound of wood breaking when crafts planks.
 
 ----------------------------------------------------------------------------
 
+### DurabilityOCR
+
+//todo
+
+----------------------------------------------------------------------------
+
+### AttributeModifierOCR
+
+//todo
+
+----------------------------------------------------------------------------
+
 # Rule reversing
 ```java
 YOUR_RULE.setReversed(true);
