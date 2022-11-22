@@ -1,17 +1,15 @@
-# Recipe Blocking Rules (RBR)
-
 Recipe Blocking Rules let you lock recipes for selected items and unlock them, when player meets specified conditions.
 
 -----------------------
 
 ## RecipeBlockingRules
 
-This is the simplest rule. It makes selected items uncraftable (forever).
+- RBR classes requires string and ItemTag
+- String is a tooltip that will be added to items affected by this rule, and ItemTag specifies items affected by this rule
+- All RBR classes extend the RecipeBlockingRules
+- If you leave an empty string (""), tooltip won't be added
 
-It requires ```string``` and ```ItemTag``` .  
-String is a tooltip that will be displayed on items, and ItemTag are items affected by this rule.  
-When you leave an empty string (```""```), no tooltip will be added   
-<b>All RBR rules extend RecipeBlockingRules, so they also need tooltip and tag</b>
+RecipeBlockingRules is a base for other rules, but can be used to block items <b>forever</b>
 
 ```java
 RecipeBlockingRules EXAMPLE = new RecipeBlockingRules("Example tooltip", ItemTags.PLANKS);
@@ -87,21 +85,17 @@ All planks cannot be crafted when player is not on one of the forest biomes. Add
 
 Makes selected items craftable only when player has specified level
 
-It requires ```int``` <s>and ```boolean```</s>   
-int is the level. <s>When boolean is false, player must have specified level (or higher level) to craft. When true, player must be <b>under</b> specified level to craft item</s>
+It requires ```int``` 
+int is the level required to unlock items
 
-<i>Boolean has been deleted in 1.0.2 version. Use rule reversing
-
-1.0.1 version:
-```java
-PlayerLevelRBR EXAMPLE = new PlayerLevelRBR("12 lvl", ItemTags.PLANKS, 12, false);
-```
-1.0.2 version:
 ```java
 PlayerLevelRBR EXAMPLE = new PlayerLevelRBR("12 lvl", ItemTags.PLANKS, 12);
 ```
 <b>Result:</b>
 
 All planks cannot be crafted when player doesn't have 12 lvl or higher. Additionally, appends tooltip "Crafting Requirements (SHIFT)" to locked items and when player holds shift, that tooltip is replaced with our string saying "12 lvl"
+
+<b>Note:</b>
+- if you want to make items craftable when player is under specified level, reverse rule
 
 ----------------------------------------------------------------------------
