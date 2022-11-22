@@ -96,6 +96,6 @@ PlayerLevelRBR EXAMPLE = new PlayerLevelRBR("12 lvl", ItemTags.PLANKS, 12);
 All planks cannot be crafted when player doesn't have 12 lvl or higher. Additionally, appends tooltip "Crafting Requirements (SHIFT)" to locked items and when player holds shift, that tooltip is replaced with our string saying "12 lvl"
 
 <b>Note:</b>
-- if you want to make items craftable when player is under specified level, reverse rule
+- reverse rule if you want to make items craftable when player is under specified level
 
 ----------------------------------------------------------------------------
