@@ -1,5 +1,3 @@
-# On Craft Rules (OCR)
-
 On Craft Rules let you do something, when player crafts one of specified items
 
 -----------------------
