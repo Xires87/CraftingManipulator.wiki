@@ -8,7 +8,7 @@ Example:
 ```java
         @Override
 	public void onInitialize() {
-		ExperienceOCR EXAMPLE = new ExperienceOCR("Example tootlip", ItemTags.PLANKS, 10, true);
+		ExperienceOCR EXAMPLE = new ExperienceOCR(ItemTags.PLANKS, 10, true);
                 
                 [...]
 	}
