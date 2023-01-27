@@ -19,7 +19,7 @@ TooltipRules EXAMPLE = new TooltipRules(ItemTags.PLANKS, "Hold shift to display 
 ```
 
 # Formatting
-You can set Formatting to your tooltips. Variable `tooltipFormatting` is for tooltip shown when player **doesnt** hold specified key (only for tooltip from second constructor). Variable `tooltipWhenKeyPressedFormatting` is for second tooltip (or tooltip from first constructor)
+You can set Formatting to your tooltips. Variable `tooltipFormatting` is for tooltip shown when player **doesnt** hold specified key (or tooltip from first constructor). Variable `tooltipWhenKeyPressedFormatting` is for tooltip shown when player holds specified key
 
 **Example:**
 ```java
