@@ -147,3 +147,27 @@ DurabilityOCR EXAMPLE = new DurabilityOCR("", ItemTags.PIGLIN_LOVED, 12, UnlockC
 
 <b>Note:</b>
 - OCR rules with requirements can be reversed
+
+----------------------------------------------------------------------------
+
+## Selecting Screen Handlers for OCR
+
+Recipe Blocking Rules work only when player uses crafting table. On Craft Rules (all except DurabilityOCR and AttributeModifierOCR) work whenever item is crafted (even items obtained through trading with villagers count as crafted items). To prevent it, you can select Screen Handler(-s) at which your rule will work.
+
+
+<b>How to do it:</b>
+
+Use getSelectedScreenHandlers() method to get a list with screen handlers for your rule (it is empty by default) and then add a class of selected screen handler.
+
+```java
+YOUR_RULE.getSelectedScreenHandlers().add(MyScreenHandler.class);
+```
+
+<b>For example:</b>
+
+```java
+ExperienceOCR ocr = new ExperienceOCR(ItemTags.PLANKS, 2, false);
+ocr.getSelectedScreenHandlers().add(CraftingScreenHandler.class);
+```
+
+
