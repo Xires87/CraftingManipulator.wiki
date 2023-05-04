@@ -14,7 +14,7 @@ YOUR_RULE.setReversed(true);
 
 Creating a rule:
 ```java
-PlayerLevelRBR PLANKS_REQUIRE_LEVEL = new PlayerLevelRBR("12 lvl", ItemTags.PLANKS, 12);
+PlayerLevelRBR PLANKS_REQUIRE_LEVEL = new PlayerLevelRBR(ItemTags.PLANKS, 12);
 ```
 
 Reversing created rule:
