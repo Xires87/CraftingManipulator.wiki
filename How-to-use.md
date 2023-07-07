@@ -14,4 +14,4 @@ Example:
 	}
 ```
 
-# [Practical examples](https://github.com/Xires87/FrycMod/blob/master/src/main/java/net/fryc/frycmod/crafting/CraftingRules.java)
+# [Practical examples](https://github.com/Xires87/HammersAndSmithing/blob/master/src/main/java/net/fryc/hammersandtables/craftingManipulator/Rules.java)
