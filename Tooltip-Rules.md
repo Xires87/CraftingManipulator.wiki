@@ -1,5 +1,5 @@
 # Using TooltipRules
-Tooltip Rules let you append tooltip to all items from tag.
+Tooltip Rules let you append tooltip to all items from tag and/or HashSet
 
 **It has 2 constructors:**
 
