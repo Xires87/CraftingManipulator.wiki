@@ -13,10 +13,6 @@ On Craft Rules let you do something, when player crafts one of specified items
 
 Makes selected items give player xp (or level) when crafted.
 
-
-It requires ```int``` and ```boolean```   
-int is the amount of experience (or levels). When boolean is true, player gets experience when crafts items specified in tag. When false, player gets levels instead of experience.
-
 ```java
 ExperienceOCR EXAMPLE = new ExperienceOCR(ItemTags.PLANKS, 2, true);
 ```
@@ -34,10 +30,6 @@ Player gets +2 xp points when crafts planks.
 
 Makes selected items give player status effect when crafted.
 
-
-It requires ```StatusEffect``` and 2x```int```   
-StatusEffect is status effect player will get. First int is duration of the status effect. Second int is amplifier.
-
 ```java
 StatusEffectOCR EXAMPLE = new StatusEffectOCR(ItemTags.PLANKS, StatusEffects.SLOWNESS, 100, 1);
 ```
@@ -51,10 +43,6 @@ Player gets slowness II when crafts planks.
 ### PlaySoundOCR
 
 Makes selected items play sound when crafted. <b>This is the only rule that doesn't append tooltip to affected items.</b>
-
-
-It requires ```SoundEvent``` and 2x```float```   
-SoundEvent is sound that will be played. First float is volume. Second float is pitch.
 
 ```java
 PlaySoundOCR EXAMPLE = new PlaySoundOCR(ItemTags.PLANKS, SoundEvents.BLOCK_WOOD_BREAK, 0.5f, 1.0f);
@@ -70,9 +58,6 @@ Player will hear a sound of wood breaking when crafts planks.
 
 Damages crafted items
 
-It requires ```int``` 
-int is the amount of damage that will be applied to crafted item
-
 ```java
 DurabilityOCR EXAMPLE = new DurabilityOCR(ItemTags.PIGLIN_LOVED, 12);
 ```
@@ -83,12 +68,9 @@ Golden items are damaged when crafted
 
 ----------------------------------------------------------------------------
 
-### AttributeModifierOCR
+### AttributeModifierOCR (deprecated)
 
-Gives attributes for <b>armors</b>
-
-It requires ```EntityAttribute``` , ```double``` and ```EntityAttributeModifier.Operation```  
-EntityAttribute is the attribute that will be added to crafted armor, double is the value of attribute
+Gives attributes for **armors** (custom attributes will disappear)
 
 
 ```java
