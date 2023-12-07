@@ -4,9 +4,8 @@ On Craft Rules let you do something, when player crafts one of specified items
 
 ## OnCraftRules
 
-- This class has protected access
+- This is a base for OCR classes
 - All OCR classes extend the OnCraftRules
-- OCR classes require ```ItemTag```
 
 ------------------------
 
