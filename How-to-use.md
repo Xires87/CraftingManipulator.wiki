@@ -1,5 +1,5 @@
 # How to create rules
-To create rules, you will need [Tags](https://fabricmc.net/wiki/tutorial:tags) (every rule requires ItemTag)
+To create rules, you will need [Tags](https://fabricmc.net/wiki/tutorial:tags) or HashSets
 
 In your main file, inside onInitialize method, create new object of selected class
 
