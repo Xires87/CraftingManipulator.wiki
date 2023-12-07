@@ -4,18 +4,16 @@ Recipe Blocking Rules let you lock recipes for selected items and unlock them, w
 
 ## RecipeBlockingRules
 
-- RBR classes requires ItemTag
-- ItemTag specifies items affected by this rule
+- RecipeBlockingRules is a base for other rules, but can be used to block items **forever**
 - All RBR classes extend the RecipeBlockingRules
 
-RecipeBlockingRules is a base for other rules, but can be used to block items <b>forever</b>
 
 ```java
 RecipeBlockingRules EXAMPLE = new RecipeBlockingRules(ItemTags.PLANKS);
 ```
 <b>Result:</b>
 
-All planks cannot be crafted and have a tooltip "Uncraftable".
+All planks cannot be crafted.
 
 -------------------------------------------------------------------------------------------------------
 
@@ -23,8 +21,6 @@ All planks cannot be crafted and have a tooltip "Uncraftable".
 ### ItemInInventoryRBR
 
 Makes selected items craftable only when player has specified item(-s) in inventory.
-
-It requires ```ItemTag``` containing items needed to unlock recipes for items specified in previous tag.
 
 
 ```java
@@ -45,9 +41,6 @@ All planks cannot be crafted when player doesn't have dirt in inventory.
 
 Makes selected items craftable only when player stands near one of the specified blocks
 
-It requires ```BlockTag``` containing blocks, that player has to stand near, to unlock recipes for items specified in previous tag.
-
-
 ```java
 StandNearBlockRBR EXAMPLE = new StandNearBlockRBR(ItemTags.PLANKS, BlockTags.SOUL_SPEED_BLOCKS);
 ```
@@ -61,8 +54,6 @@ All planks cannot be crafted when player doesn't stand near soul sand or soul so
 ### BeOnBiomeRBR
 
 Makes selected items craftable only when player is on one of specified biomes
-
-It requires ```BiomeTag``` containing biomes, that player has to be on, to unlock recipes for items specified in previous tag.
 
 
 ```java
@@ -81,9 +72,6 @@ All planks cannot be crafted when player is not on one of the forest biomes.
 ### PlayerLevelRBR
 
 Makes selected items craftable only when player has specified level
-
-It requires ```int``` 
-int is the level required to unlock items
 
 ```java
 PlayerLevelRBR EXAMPLE = new PlayerLevelRBR(ItemTags.PLANKS, 12);
