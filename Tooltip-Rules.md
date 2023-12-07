@@ -3,11 +3,11 @@ Tooltip Rules let you append tooltip to all items from tag.
 
 **It has 2 constructors:**
 
-* First constructor appends simple tooltip to items. It requires `ItemTag` and `String`
+* First constructor appends simple tooltip to items.
 
 **Example:**
 ```java
-TooltipRules EXAMPLE = new TooltipRules(ItemTags.PLANKS, "Example tooltip");
+TooltipRules EXAMPLE = new TooltipRules(ItemTags.PLANKS, Text.literal("Example Tooltip"));
 ```
 
 
@@ -15,19 +15,5 @@ TooltipRules EXAMPLE = new TooltipRules(ItemTags.PLANKS, "Example tooltip");
 
 **Example:**
 ```java
-TooltipRules EXAMPLE = new TooltipRules(ItemTags.PLANKS, "Hold shift to display tooltip", PressedKey.SHIFT, "Example tooltip");
+TooltipRules EXAMPLE = new TooltipRules(ItemTags.PLANKS, Text.literal("Hold shift to display tooltip"), PressedKey.SHIFT, Text.literal("Example Tooltip"));
 ```
-
-# Formatting
-You can set Formatting to your tooltips. Variable `tooltipFormatting` is for tooltip shown when player **doesnt** hold specified key (or tooltip from first constructor). Variable `tooltipWhenKeyPressedFormatting` is for tooltip shown when player holds specified key
-
-**Example:**
-```java
-TooltipRules EXAMPLE = new TooltipRules(ItemTags.PLANKS, "Hold shift to display tooltip", PressedKey.SHIFT, "Example tooltip");
-EXAMPLE.tooltipFormatting = new Formatting[]{Formatting.BOLD, Formatting.BLUE};
-EXAMPLE.tooltipWhenKeyPressedFormatting = new Formatting[]{Formatting.ITALIC, Formatting.DARK_PURPLE};
-```
-
-**Result:**
-
-Tooltip saying "Example tooltip" will be dark purple and italic. Tooltip saying "Hold shift to display tooltip" will be blue and bold.
