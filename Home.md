@@ -6,6 +6,6 @@ Welcome to the CraftingManipulator wiki!
 }
 
 dependencies {
-    modImplementation 'com.github.Xires87:CraftingManipulator:4.1.0'
+    modImplementation 'com.github.Xires87:CraftingManipulator:4.2.0'
 }
 ```
