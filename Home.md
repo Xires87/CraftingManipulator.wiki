@@ -1,6 +1,5 @@
 Welcome to the CraftingManipulator wiki!
 
-todo
 
 ```groovy
   repositories {
